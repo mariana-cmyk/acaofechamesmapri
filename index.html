@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Mapri Veículos - Operação Limpa Pátio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+        }
+
+        .status-pill {
+            padding: 2px 10px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header / Hero Section -->
+    <header class="gradient-bg text-white py-12 px-6 shadow-lg">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0">
+                <h1 class="text-4xl font-extrabold tracking-tight">🚀 Operação Limpa Pátio Mapri</h1>
+                <p class="text-blue-100 mt-2 text-lg">A Última Chance: Liquidação total para renovação de vitrine.</p>
+                <p class="text-white mt-2 font-semibold text-xl border-t border-white/20 pt-2 inline-block">Especialista Mariana Pisciottano</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md p-4 rounded-xl border border-white/20">
+                <p class="text-sm uppercase tracking-widest font-semibold text-blue-200">Meta do Mês</p>
+                <p class="text-3xl font-bold italic">FECHA MÊS</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        
+        <!-- 1. Condições Irresistíveis (O Isca) -->
+        <section class="mb-12">
+            <div class="flex items-center mb-6">
+                <div class="w-2 h-8 bg-blue-600 rounded mr-3"></div>
+                <h2 class="text-2xl font-bold">1. Condições Irresistíveis (O "Isca")</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-2xl border-b-4 border-blue-500 shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4 text-blue-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor font-bold">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Transferência Grátis</h3>
+                    <p class="text-gray-600 text-sm">O clássico que remove a burocracia e agiliza o fechamento imediato.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-2xl border-b-4 border-green-500 shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mb-4 text-green-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Tanque Cheio</h3>
+                    <p class="text-gray-600 text-sm">Pronto para rodar. Sensação de benefício imediato ao cliente no ato da entrega.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-2xl border-b-4 border-purple-500 shadow-sm card-hover">
+                    <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-4 text-purple-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Carência de 90 Dias</h3>
+                    <p class="text-gray-600 text-sm">Compre agora e comece a pagar apenas daqui a 3 meses (sujeito a aprovação).</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            
+            <!-- 2. Cronograma -->
+            <div class="lg:col-span-2">
+                <div class="flex items-center mb-6">
+                    <div class="w-2 h-8 bg-blue-600 rounded mr-3"></div>
+                    <h2 class="text-2xl font-bold">2. Cronograma de Execução</h2>
+                </div>
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+                    <table class="w-full text-left">
+                        <thead class="bg-gray-50 border-b border-gray-100">
+                            <tr>
+                                <th class="px-6 py-4 font-bold text-gray-600 uppercase text-xs tracking-wider">Fase / Dia</th>
+                                <th class="px-6 py-4 font-bold text-gray-600 uppercase text-xs tracking-wider">Foco da Ação</th>
+                                <th class="px-6 py-4 font-bold text-gray-600 uppercase text-xs tracking-wider">Canal Principal</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            <tr class="hover:bg-blue-50/50 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-blue-600">D-2 (Aquecimento)</td>
+                                <td class="px-6 py-4">Vazamento de ofertas e listas vips.</td>
+                                <td class="px-6 py-4"><span class="bg-green-100 text-green-700 status-pill">WhatsApp & Stories</span></td>
+                            </tr>
+                            <tr class="hover:bg-blue-50/50 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-blue-600">Dia 1 (Quinta)</td>
+                                <td class="px-6 py-4">Abertura: Foco em "vendas quentes" e leads parados.</td>
+                                <td class="px-6 py-4"><span class="bg-blue-100 text-blue-700 status-pill">CRM / Transmissão</span></td>
+                            </tr>
+                            <tr class="hover:bg-blue-50/50 transition-colors">
+                                <td class="px-6 py-4 font-semibold text-blue-600">Dia 2 (Sexta)</td>
+                                <td class="px-6 py-4">Pressão: Prova social e divulgação de carros vendidos.</td>
+                                <td class="px-6 py-4"><span class="bg-purple-100 text-purple-700 status-pill">Instagram Ads</span></td>
+                            </tr>
+                            <tr class="hover:bg-blue-50/50 transition-colors bg-blue-50/30">
+                                <td class="px-6 py-4 font-bold text-blue-700">Dia 3 (Sábado)</td>
+                                <td class="px-6 py-4 font-semibold">O Ápice: Plantão de vendas e evento físico.</td>
+                                <td class="px-6 py-4"><span class="bg-red-100 text-red-700 status-pill">Showroom / Som</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3. Checklist do Evento -->
+            <div>
+                <div class="flex items-center mb-6">
+                    <div class="w-2 h-8 bg-blue-600 rounded mr-3"></div>
+                    <h2 class="text-2xl font-bold">3. Checklist Evento</h2>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 space-y-4">
+                    <div class="flex items-start">
+                        <input type="checkbox" class="mt-1 h-5 w-5 text-blue-600 rounded border-gray-300">
+                        <div class="ml-3">
+                            <p class="font-bold">Visual Impactante</p>
+                            <p class="text-xs text-gray-500">Wind banners, pórtico e faixas "FECHA MÊS".</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <input type="checkbox" class="mt-1 h-5 w-5 text-blue-600 rounded border-gray-300">
+                        <div class="ml-3">
+                            <p class="font-bold">Experiência Gastronômica</p>
+                            <p class="text-xs text-gray-500">Café da manhã reforçado ou coquetel para famílias.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <input type="checkbox" class="mt-1 h-5 w-5 text-blue-600 rounded border-gray-300">
+                        <div class="ml-3">
+                            <p class="font-bold">Sino da Vitória</p>
+                            <p class="text-xs text-gray-500">Buzina ou sino para celebrar cada carro vendido.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <input type="checkbox" class="mt-1 h-5 w-5 text-blue-600 rounded border-gray-300">
+                        <div class="ml-3">
+                            <p class="font-bold">Som & Animação</p>
+                            <p class="text-xs text-gray-500">Locutor ou playlist energética na loja.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 & 5. Copywriting e Diferencial -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <!-- Copywriting -->
+            <div class="bg-white p-8 rounded-2xl shadow-md relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-24 w-24" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4 flex items-center">
+                    <span class="mr-2">💬</span> Estratégia Digital (Copy)
+                </h3>
+                <div class="bg-gray-50 p-4 rounded-xl border-l-4 border-blue-500 italic text-gray-700 mb-4">
+                    "Olá <strong>[Nome]</strong>! Aqui é o <strong>[Vendedor]</strong> da Mapri Veículos. O patrão liberou uma verba extra para batermos a meta do mês e eu separei 5 unidades com preço de custo e transferência grátis. Essa condição vale só até sábado às 14h. Posso te mandar a lista das naves?"
+                </div>
+                <button class="bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-6 rounded-full text-sm transition-colors flex items-center">
+                    Copiar Script
+                </button>
+            </div>
+
+            <!-- Diferencial e Dica de Ouro -->
+            <div class="space-y-6">
+                <div class="bg-blue-600 text-white p-6 rounded-2xl shadow-md">
+                    <h3 class="text-xl font-bold mb-2 flex items-center">
+                        <span class="mr-2">💳</span> Aprovação Imediata
+                    </h3>
+                    <p class="text-blue-100 text-sm">
+                        Chame parceiros bancários (BV, Santander, Itaú) para o showroom. "Crédito aprovado na hora" é o maior gatilho para decisões rápidas.
+                    </p>
+                </div>
+                <div class="bg-amber-100 border border-amber-200 p-6 rounded-2xl">
+                    <h3 class="text-amber-800 font-extrabold mb-2 flex items-center italic">
+                        <span class="mr-2 text-xl">💡</span> DICA DE OURO
+                    </h3>
+                    <p class="text-amber-900 text-sm leading-relaxed">
+                        Faça uma <strong>Live no Instagram</strong> na sexta à noite. Mostre 3 carros específicos e afirme: <em>"Estes três não passam de amanhã cedo!"</em>. A escassez gera ação imediata.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm border-t border-gray-800">
+        <p>&copy; 2025 Mapri Veículos - Operação Comercial Planejada</p>
+    </footer>
+
+</body>
+</html>
